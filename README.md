@@ -8,7 +8,7 @@
 
 Vas a consumir una API pública. Puedes elegir una de estas:
 
-- **JSONPlaceholder** → `https://jsonplaceholder.typicode.com`
+- **JSONPlaceholder** → `https://jsonplaceholder.typicode.com/posts`
 - **Rick & Morty API** → `https://rickandmortyapi.com/api`
 
 ---
